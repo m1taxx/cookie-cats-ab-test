@@ -1,0 +1,4 @@
+metric,gate_30,gate_40,diff,ci_low,ci_high,raw_p,holm_p,unit,significant_holm
+retention_1 (%),44.8188,44.2283,0.5905,-0.0582,1.2392,0.0744,0.1018,pp,False
+retention_7 (%),19.0201,18.2,0.8201,0.3121,1.3282,0.0016,0.0047,pp,True
+sum_gamerounds (mean),51.3421,51.2988,0.0433,-1.3089,1.3457,0.0509,0.1018,rounds,False
