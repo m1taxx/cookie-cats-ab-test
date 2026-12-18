@@ -97,7 +97,3 @@ Cookie Cats is a mobile puzzle game. At certain levels players hit a *gate* and 
 3. Run all cells. The dataset is downloaded automatically with `kagglehub`; no manual download is needed.
 4. The last cell exports the dashboard tables (the CSV files in `data/`).
 5. To explore the dashboard, open `tableau/cookie_cats_ab_dashboard.twbx` in Tableau Public or Tableau Desktop.
-
-## Author
-
-**Mykhailo Piekhtieriev**: [LinkedIn](https://linkedin.com/in/михайло-пєхтєрєв) · [Telegram](https://t.me/m1taxx)
